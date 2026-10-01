@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Armando Macamo 👋
 
-<!--
-**armando-liedson-dev/armando-liedson-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science and Engineering student at ISUTC.
 
-Here are some ideas to get you started:
+Founder of NandVerse, building digital solutions that combine technology, design and innovation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+I'm a technology enthusiast focused on software development and digital products.
+
+Currently developing my skills in:
+
+- Software Engineering
+- Web Development
+- Algorithms & Data Structures
+- Database Systems
+- Digital Solutions
+
+---
+
+## Technologies
+
+### Languages
+Java  
+JavaScript  
+SQL  
+
+### Frontend
+React  
+HTML  
+CSS  
+
+---
+
+## Current Focus
+
+🚀 Building software projects  
+💻 Improving my engineering skills  
+🌍 Creating solutions for real-world problems  
+
+---
+
+## Founder
+
+Founder of **NandVerse** — a digital initiative focused on technology, branding and innovative solutions.
+
+---
+
+## Connect
+
+LinkedIn: Armando Macamo
