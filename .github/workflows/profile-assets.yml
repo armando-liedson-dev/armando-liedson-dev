@@ -1,0 +1,41 @@
+name: Refresh profile assets
+
+on:
+  workflow_dispatch:
+  # Daily refresh is off until the owner approves it. To enable, uncomment:
+  # schedule:
+  #   - cron: "17 3 * * *"
+
+permissions:
+  contents: write   # needed only to commit the four generated SVG files
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: armando-liedson-dev
+          outputs: |
+            assets/generated/snake-light.svg?color_snake=%23101416&color_dots=%23ebebe6,%23c2c4bc,%23898d83,%23555a52,%23101416
+            assets/generated/snake-dark.svg?color_snake=%23F6F5EE&color_dots=%23191d1f,%2343494a,%236f7570,%23a5a99f,%23deded6
+
+      - name: Build activity cards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/build_stats.py
+          python3 scripts/still_fallback.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated
+          git diff --cached --quiet || { git commit -m "chore: refresh profile assets"; git push; }
