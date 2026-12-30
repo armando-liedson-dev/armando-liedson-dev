@@ -1,0 +1,46 @@
+{
+  "nandbank-system": {
+    "title": "NandBank",
+    "description": "keeping banking operations consistent and recoverable across regions. An academic distributed-banking prototype with two-phase commit, regional replication and controlled failover. All money and accounts are fictitious.",
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Docker",
+      "Java"
+    ],
+    "status": "academic prototype",
+    "cover": "assets/covers/nandbank.png",
+    "demo": " · [Static visual demo](https://armando-liedson-dev.github.io/NandBank-System/) (no backend)"
+  },
+  "mova-app": {
+    "title": "Mova",
+    "description": "connecting passengers and drivers for urban transport. A front-end prototype with separate passenger and driver journeys, simulated sign-in and responsive dashboards.",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "TanStack Router",
+      "Tailwind CSS"
+    ],
+    "status": "academic prototype",
+    "cover": "assets/covers/mova.png",
+    "demo": ""
+  },
+  "secureshare-university-": {
+    "title": "SecureShare",
+    "description": "controlling who can access university documents and detecting altered copies. A prototype with role and department access, two-node file replication, SHA-256 integrity checks and audit records.",
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker",
+      "JavaScript"
+    ],
+    "status": "academic prototype, fictitious data only",
+    "cover": "assets/covers/secureshare.png",
+    "demo": ""
+  }
+}

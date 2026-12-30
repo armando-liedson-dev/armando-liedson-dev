@@ -1,11 +1,9 @@
 <div align="center">
 
-<a href="assets/nandverse-brand-story.mp4">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/nandverse-poster.png">
     <img src="assets/nandverse-hero.gif" width="840" alt="Nand (from Armando) and Verse (from Versidade) join as NandVerse. Four parts, idea, identity, technology and direction, connect and reveal the NandVerse monogram. Conectando ideias. Criando realidades.">
   </picture>
-</a>
 
 # Armando Macamo
 
@@ -16,7 +14,7 @@
   <img src="assets/intro-light.svg" width="840" alt="Software, design and innovation. Engineering meets creative direction. Building digital solutions for Mozambique. Conectando ideias. Criando realidades.">
 </picture>
 
-[Watch the 12-second brand film](assets/nandverse-brand-story.mp4) · [Selected work](#selected-work) · [LinkedIn](https://www.linkedin.com/in/armando-macamo-6830143a2/) · [Instagram](https://www.instagram.com/nandverse.agency/)
+[Instagram](https://www.instagram.com/nandverse.agency/) · [LinkedIn](https://www.linkedin.com/in/armando-macamo-6830143a2/) · [Email](mailto:nandverse.company@gmail.com)
 
 </div>
 
@@ -30,6 +28,9 @@ I welcome collaborations on web experiences, software projects and brand identit
 
 ## Selected work
 
+<!-- nandverse:portfolio:start -->
+
+<!-- nandverse:card:legacy:nandbank-system -->
 <a href="https://github.com/armando-liedson-dev/NandBank-System"><img src="assets/covers/nandbank.png" width="840" alt="NandBank: home page of the static demo"></a>
 
 ### NandBank
@@ -39,7 +40,9 @@ I welcome collaborations on web experiences, software projects and brand identit
 `Python` `FastAPI` `React` `TypeScript` `PostgreSQL` `Docker` `Java`
 
 **Status:** academic prototype · [Source](https://github.com/armando-liedson-dev/NandBank-System) · [Static visual demo](https://armando-liedson-dev.github.io/NandBank-System/) (no backend)
+<!-- nandverse:card:end -->
 
+<!-- nandverse:card:legacy:mova-app -->
 <a href="https://github.com/armando-liedson-dev/Mova-App"><img src="assets/covers/mova.png" width="840" alt="Mova: landing page captured from a local run"></a>
 
 ### Mova
@@ -49,7 +52,9 @@ I welcome collaborations on web experiences, software projects and brand identit
 `React` `TypeScript` `Vite` `TanStack Router` `Tailwind CSS`
 
 **Status:** academic prototype · [Source](https://github.com/armando-liedson-dev/Mova-App)
+<!-- nandverse:card:end -->
 
+<!-- nandverse:card:legacy:secureshare-university- -->
 <a href="https://github.com/armando-liedson-dev/SecureShare-University-"><img src="assets/covers/secureshare.png" width="840" alt="SecureShare: sign-in screen captured from a local run"></a>
 
 ### SecureShare
@@ -59,7 +64,9 @@ I welcome collaborations on web experiences, software projects and brand identit
 `Python` `FastAPI` `PostgreSQL` `Docker` `JavaScript`
 
 **Status:** academic prototype, fictitious data only · [Source](https://github.com/armando-liedson-dev/SecureShare-University-)
+<!-- nandverse:card:end -->
 
+<!-- nandverse:card:legacy:nandmanager-notion-sync -->
 ### NandManager · Notion Sync
 
 A desktop project for synchronising and protecting files through Notion.
@@ -67,6 +74,9 @@ A desktop project for synchronising and protecting files through Notion.
 `Python`
 
 **Status:** ongoing · repository link pending verification
+<!-- nandverse:card:end -->
+
+<!-- nandverse:portfolio:end -->
 
 [All repositories](https://github.com/armando-liedson-dev?tab=repositories)
 
@@ -106,7 +116,7 @@ A desktop project for synchronising and protecting files through Notion.
 
 <a href="https://www.linkedin.com/in/armando-macamo-6830143a2/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="40" alt="LinkedIn"></picture></a>&nbsp;
 <a href="https://www.instagram.com/nandverse.agency/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-instagram-dark.svg"><img src="assets/link-instagram-light.svg" height="40" alt="NandVerse on Instagram"></picture></a>&nbsp;
-<a href="https://github.com/armando-liedson-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-github-dark.svg"><img src="assets/link-github-light.svg" height="40" alt="GitHub"></picture></a>
+<a href="mailto:nandverse.company@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" height="40" alt="Email"></picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/closing-dark.svg">

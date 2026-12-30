@@ -27,7 +27,7 @@ for mode,ink in INKS.items():
     css+=f'#rest{{opacity:0;animation:r .01s {2*T}s forwards}}@keyframes r{{to{{opacity:1}}}}@media (prefers-reduced-motion:reduce){{g[id^=g]{{display:none}}#rest{{animation:none;opacity:1}}}}'
     body+=f'<g id="rest">{path(LINES[last],S,(W-width(LINES[last],S))/2,48)}</g>'
     (A/f'intro-{mode}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{" ".join(LINES)}" fill="{ink}"><style>{css}</style>{body}</svg>')
-    for name in ['LinkedIn','Instagram','GitHub']:
+    for name in ['LinkedIn','Instagram','GitHub','Email']:
         w=int(width(name,18))+44
         (A/f'link-{name.lower()}-{mode}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 40" width="{w}" height="40" fill="{ink}"><rect x=".75" y=".75" width="{w-1.5}" height="38.5" fill="none" stroke="{ink}" stroke-width="1.5"/>{path(name,18,22,26)}</svg>')
     t='Conectando ideias. Criando realidades.'; w=width(t,26)
