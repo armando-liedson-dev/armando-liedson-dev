@@ -1,0 +1,50 @@
+name: Refresh selected work
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: 'Apply and commit changes (unchecked = dry run)'
+        required: true
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'armando-liedson-dev/armando-liedson-dev'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3; same pin as existing workflow
+      - name: Test portfolio generator
+        run: python3 -m unittest discover -s portfolio/tests -v
+      - name: Generate portfolio
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          APPLY: ${{ github.event_name == 'schedule' || inputs.apply }}
+        run: |
+          mkdir -p assets/portfolio-generated
+          if [ "$APPLY" = "true" ]; then
+            python3 scripts/build_portfolio.py --apply
+          else
+            python3 scripts/build_portfolio.py
+          fi
+      - name: Commit changed portfolio files
+        if: github.event_name == 'schedule' || inputs.apply
+        run: |
+          git add -- README.md
+          if [ -n "$(git ls-files -- assets/portfolio-generated)" ] || [ -n "$(find assets/portfolio-generated -type f -name '*.png' -print -quit)" ]; then
+            git add -A -- assets/portfolio-generated
+          fi
+          git diff --cached --check
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'chore: refresh selected work'
+            git push
+          fi
